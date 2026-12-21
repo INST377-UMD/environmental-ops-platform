@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.*
+*.env
+*.env.*
+.envrc
+!.env.example
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vercel/
+.cache/
+coverage/
+*.log
+*.tmp
+*.swp

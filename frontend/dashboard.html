@@ -1,0 +1,87 @@
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Environmental Dashboard | Environmental Operations</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js" defer></script>
+  <script src="/dashboard-environment.js" defer></script>
+  <script src="/dashboard-operations.js" defer></script>
+  <script src="/dashboard.js" defer></script>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <nav aria-label="Main navigation">
+      <a href="/" class="brand">Environmental Operations</a>
+      <a href="/">Home</a>
+      <a href="/about.html">About</a>
+      <a href="/dashboard.html" aria-current="page">Dashboard</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Environmental Dashboard</h1>
+    <label for="site-select">Monitored site</label>
+    <select id="site-select" disabled><option>Loading sites…</option></select>
+    <p id="site-status" role="status"></p>
+
+    <section aria-labelledby="map-heading">
+      <h2 id="map-heading">Monitored site map</h2>
+      <div id="site-map" aria-label="Map of monitored sites"></div>
+      <p id="map-status" role="status"></p>
+    </section>
+
+    <section aria-labelledby="conditions-heading">
+      <h2 id="conditions-heading">Current environmental conditions</h2>
+      <p id="conditions-status" role="status"></p>
+      <dl id="conditions"></dl>
+    </section>
+
+    <section aria-labelledby="weather-heading">
+      <h2 id="weather-heading">Weather forecast</h2>
+      <p id="weather-status" role="status"></p>
+      <div class="chart" id="weather-chart-wrap" hidden>
+        <canvas id="weather-chart" role="img" aria-label="Seven-day forecast of minimum and maximum temperatures"></canvas>
+      </div>
+    </section>
+
+    <section aria-labelledby="air-heading">
+      <h2 id="air-heading">Air-quality forecast</h2>
+      <p id="air-status" role="status"></p>
+      <div class="chart" id="air-chart-wrap" hidden>
+        <canvas id="air-chart" role="img" aria-label="Forecast U.S. Air Quality Index by hour"></canvas>
+      </div>
+    </section>
+
+    <section aria-labelledby="risk-heading">
+      <h2 id="risk-heading">Current environmental risk</h2>
+      <p id="risk-status" role="status"></p>
+      <p id="risk-result" hidden><strong id="risk-severity"></strong> <span id="risk-explanation"></span></p>
+    </section>
+
+    <section aria-labelledby="rules-heading">
+      <h2 id="rules-heading">Configured thresholds</h2>
+      <p id="rules-status" role="status"></p>
+      <div class="table-wrap" id="rules-wrap" hidden>
+        <table>
+          <thead><tr><th scope="col">Measurement</th><th scope="col">Comparison</th><th scope="col">Severity</th><th scope="col">Threshold</th></tr></thead>
+          <tbody id="rules-list"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section aria-labelledby="tasks-heading">
+      <h2 id="tasks-heading">Mitigation tasks</h2>
+      <form id="task-form">
+        <label for="task-title">Task title</label>
+        <input id="task-title" name="title" required maxlength="160">
+        <button type="submit" disabled>Add task</button>
+      </form>
+      <p id="tasks-status" role="status"></p>
+      <p id="task-write-status" role="status"></p>
+      <ul id="tasks-list"></ul>
+    </section>
+  </main>
+  <footer>Environmental Operations and Risk Platform · INST377 academic demonstration</footer>
+</body>
+</html>

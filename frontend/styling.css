@@ -1,0 +1,73 @@
+body {
+  background: #fafafa;
+  color: #222;
+  font: 16px/1.5 system-ui, sans-serif;
+  margin: 0;
+}
+
+header, footer {
+  background: #f0f0f0;
+  border-bottom: 1px solid #ccc;
+}
+
+nav, main, footer {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 14.4px 16px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6.4px 16px;
+}
+
+a { color: #164b76; }
+.brand, [aria-current="page"] { font-weight: bold; }
+.brand { color: inherit; }
+h1 { font-size: 28.8px; margin: 0 0 13.6px; }
+h2 { font-size: 20.8px; margin: 0 0 8px; }
+p { margin: 7.2px 0 12.8px; }
+section { margin: 22.4px 0; }
+footer { border-top: 1px solid #ccc; border-bottom: 0; font-size: 14.4px; }
+:focus-visible { outline: 2px solid #164b76; outline-offset: 2px; }
+
+/*taking me so much longer than it should be T-T */
+
+button, input, select { font: inherit; max-width: 100%; }
+input[type="number"] { width: 96px; }
+form button { margin: 3.2px 4px; }
+[role="status"]:empty, [hidden] { display: none; }
+.error { font-weight: bold; }
+
+#site-map { height: 320px; background: #eaeaea; }
+.chart { position: relative; height: 250px; }
+
+dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 3.2px 16px;
+  margin: 8px 0;
+}
+dt { font-weight: bold; }
+dd { margin: 0; }
+.table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; text-align: left; }
+th, td { border: 1px solid #bbb; padding: 5.6px 8px; }
+th { background: #eee; }
+#tasks-list li { margin-block: 7.2px; overflow-wrap: anywhere; }
+
+#risk-severity { display: inline-block; padding: 0 4px; }
+.low { color: #acbab2; background: green; }
+.moderate { color: #000000; background: yellow; }
+.high { color: #000000; background: red; }
+.critical { color: #000000; background: maroon; }
+.unavailable { background: palegoldenrod; }
+
+@media (max-width: 520px) {
+  nav, main, footer { padding-inline: 12px; }
+  #site-map { height: 260px; }
+  .chart { height: 220px; }
+  dl { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3.2px 10.4px; }
+}

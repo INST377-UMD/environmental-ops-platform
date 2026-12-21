@@ -1,0 +1,37 @@
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Environmental Operations</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <nav aria-label="Main navigation">
+      <a href="/" class="brand">Environmental Operations</a>
+      <a href="/">Home</a>
+      <a href="/about.html" aria-current="page">About</a>
+      <a href="/dashboard.html">Dashboard</a>
+    </nav>
+  </header>
+  <main>
+    <h1>About</h1>
+    <h2>The problem</h2>
+    <p>Weather forecasts, air-quality reports, and task records are often kept in separate places. This app brings them together for each monitored location.</p>
+    <h2>Intended users</h2>
+    <p>Outdoor event organizers, construction and facilities teams, field researchers, and safety coordinators can use the demonstration to explore how conditions affect planned work.</p>
+    <h2>Environmental data</h2>
+    <p>Open-Meteo provides current weather, forecasts, and air-quality data. Supabase stores the monitored sites, thresholds, and mitigation tasks.</p>
+    <h2>Risk calculations</h2>
+    <p>A rule triggers when a reading reaches or crosses its threshold in the configured direction. When every rule can be evaluated, the highest triggered severity is shown. A site with a missing, stale, or incompatible reading needed for a rule is marked unavailable.</p>
+    <h2>Limitations</h2>
+    <p>Modeled conditions can differ from on-site measurements. The thresholds are for academic demonstration. Use qualified guidance for safety decisions and enter fictional information in the shared task list.</p>
+    <h2>Data sources</h2>
+    <ul>
+      <li><a href="https://open-meteo.com/">Open-Meteo weather and air-quality forecasts</a></li>
+      <li><a href="https://atmosphere.copernicus.eu/">Copernicus Atmosphere Monitoring Service</a></li>
+      <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></li>
+    </ul>
+  </main>
+  <footer>Environmental Operations and Risk Platform · INST377 academic demonstration</footer>
+</body>
+</html>
